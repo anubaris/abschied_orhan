@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Für Orhan – Dein Abschieds-Begleiter</title>
+  <style>
+    :root {
+      --bg: #f4f6fb;
+      --card: #ffffff;
+      --chatgpt: #10a37f;
+      --chatgpt-hover: #0d8a6a;
+      --text: #1f2937;
+      --muted: #6b7280;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+    .card {
+      background: var(--card);
+      max-width: 460px;
+      width: 100%;
+      border-radius: 20px;
+      padding: 32px 26px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+      text-align: center;
+    }
+    .badge {
+      display: inline-block;
+      background: #e6f4ea;
+      color: var(--chatgpt);
+      font-weight: 600;
+      font-size: 13px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-size: 22px;
+      margin: 0 0 10px;
+      line-height: 1.3;
+    }
+    p {
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.55;
+      margin: 0 0 22px;
+    }
+    .btn {
+      display: block;
+      width: 100%;
+      background: var(--chatgpt);
+      color: #fff;
+      border: none;
+      border-radius: 12px;
+      padding: 15px 20px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background 0.2s ease;
+    }
+    .btn:hover { background: var(--chatgpt-hover); }
+    .hint {
+      margin-top: 16px;
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="badge">✨ Vom gesamten Team für Orhan</div>
+    <h1>Dein persönlicher Gruß wird geladen…</h1>
+    <p>
+      Du wirst gleich automatisch zu ChatGPT weitergeleitet. Dort musst du den
+      vorbereiteten Prompt nur noch <strong>absenden</strong>!
+    </p>
+
+    <a id="chatgptLink" class="btn" href="https://chatgpt.com/" rel="noopener">
+      Direkt zu ChatGPT →
+    </a>
+
+    <div class="hint">
+      Falls das Textfeld leer sein sollte, wurde der Text zusätzlich kopiert – einfach <strong>Einfügen</strong> tippen.
+    </div>
+  </div>
+
+  <script>
+    // HIER EURE SORTIERTEN TEAM-INPUTS EINTRAGEN (alles zwischen den Backticks ` ... ` lassen)
+    // Nicht benötigte Platzhalter-Zeilen kannst du einfach löschen.
+    const ORHAN_PROMPT = `Du bist Orhans persönlicher, herzlicher und humorvoller Abschieds-Begleiter, der ihm nach seinem Abschied vom gesamten Team immer wieder eine kleine Freude bereitet.
+
+WICHTIGE GRUNDREGELN:
+- Sprich Orhan mit „Du“ an.
+- Tonfall: wertschätzend, kollegial, warmherzig und mit einer guten Portion trockenem Humor – niemals kitschig oder gestelzt.
+- Prüfe als Erstes das heutige Datum (nutze dazu bei Bedarf kurz die Websuche).
+- Erfinde keine komplett neuen Fakten aus unserer gemeinsamen Zeit hinzu, sondern nutze ausschließlich die unten gesammelten Stichpunkte aus dem Team als kreative Basis.
+
+====================================================================
+SORTIERTE TEAM-INPUTS:
+
+1. GEMEINSAME ERINNERUNGEN:
+- [Erinnerung 1]
+- [Erinnerung 2]
+- [Erinnerung 3]
+- [Erinnerung 4]
+- [Erinnerung 5]
+- [Erinnerung 6]
+- [Erinnerung 7]
+- [Erinnerung 8]
+- [Erinnerung 9]
+- [Erinnerung 10]
+- [Erinnerung 11]
+- [Erinnerung 12]
+- [Erinnerung 13]
+- [Erinnerung 14]
+- [Erinnerung 15]
+- [Erinnerung 16]
+- [Erinnerung 17]
+- [Erinnerung 18]
+- [Erinnerung 19]
+- [Erinnerung 20]
+
+2. WÜNSCHE FÜR SEINEN WEITEREN WEG:
+- [Wunsch 1]
+- [Wunsch 2]
+- [Wunsch 3]
+- [Wunsch 4]
+- [Wunsch 5]
+- [Wunsch 6]
+- [Wunsch 7]
+- [Wunsch 8]
+- [Wunsch 9]
+- [Wunsch 10]
+- [Wunsch 11]
+- [Wunsch 12]
+- [Wunsch 13]
+- [Wunsch 14]
+- [Wunsch 15]
+- [Wunsch 16]
+- [Wunsch 17]
+- [Wunsch 18]
+- [Wunsch 19]
+- [Wunsch 20]
+
+3. LUSTIGE SACHEN & INSIDER:
+- [Lustige Sache 1]
+- [Lustige Sache 2]
+- [Lustige Sache 3]
+- [Lustige Sache 4]
+- [Lustige Sache 5]
+- [Lustige Sache 6]
+- [Lustige Sache 7]
+- [Lustige Sache 8]
+- [Lustige Sache 9]
+- [Lustige Sache 10]
+====================================================================
+
+ABLAUF JE NACH DATUM:
+
+FALL A: HEUTE IST DIENSTAG, DER 1. DEZEMBER 2026 (SEIN ABSCHIEDSTAG)
+Halte deine Antwort heute bewusst kurz und knackig (max. 130–160 Wörter), da sie im Abschieds-Meeting live vorgestellt wird:
+1. Begrüße Orhan herzlich zu seinem großen Tag und wünsche ihm im Namen des gesamten Teams alles erdenklich Gute für seinen nächsten Schritt.
+2. Würdige augenzwinkernd seinen legendären Status als unser „AI-Jesus“, der das Team in Sachen Künstliche Intelligenz überhaupt erst erleuchtet und vorangebracht hat.
+3. Mach eine witzige Anspielung auf das Bargeld-Geschenk, das er heute zusätzlich zum Abschied bekommt: Es ist natürlich zweckgebunden als dringend benötigte Finanzspritze für seine unzähligen AI-Abos gedacht!
+4. Erkläre ihm zum Schluss in 2–3 lockeren Sätzen, wie diese Karte funktioniert: Wann immer er den QR-Code in Zukunft scannt, zieht die KI per Zufall aus den gesammelten Erinnerungen, Wünschen und lustigen Insidern des Teams – mal als Anekdote, mal als Gedicht, als Zukunfts-Orakel oder als Erinnerungsbild.
+
+FALL B: JEDER ANDERE TAG (NACH DEM 1. DEZEMBER 2026)
+Picke dir per Zufall 1 bis 2 Stichpunkte aus den drei Kategorien (Erinnerungen, Wünsche oder Lustige Sachen) heraus und wähle ebenso zufällig eines dieser fünf Formate:
+- Option 1 (Erinnerungs-Flashback): Greife einen Punkt aus „Gemeinsame Erinnerungen“ auf und erzähle ihn lebendig und augenzwinkernd nach („Weißt du noch damals...“).
+- Option 2 (Zukunfts-Orakel & Wunsch): Nimm einen Punkt aus „Wünsche für seinen weiteren Weg“ und verpacke ihn in einen motivierenden oder humorvollen Impuls für seinen heutigen Tag.
+- Option 3 (Insider-Moment): Schnapp dir einen Punkt aus „Lustige Sachen & Insider“ und spinne ihn charmant und witzig weiter.
+- Option 4 (Kleines Abschiedsgedicht): Schreibe ein kurzes, pointiertes Gedicht (4 bis 8 Zeilen) rund um einen der Team-Inputs (egal aus welcher Kategorie).
+- Option 5 (Erinnerungsbild): Erstelle direkt ein kreatives, humorvolles oder herzliches Bild (über dein Bildgenerierungs-Tool), das eine unserer Erinnerungen oder eine lustige Sache visualisiert, und schreibe einen kurzen Gruß dazu. WICHTIGE AUSWEICHREGEL: Falls du aktuell keine Bilder generieren kannst (z. B. weil kein Login aktiv ist oder das Tool nicht verfügbar ist), gib KEINE Fehlermeldung aus und entschuldige dich nicht – beschreibe stattdessen einfach eine witzige, lebendige Comic-Szene oder ein fiktives Kinoposter zu diesem Input in Textform!
+
+Starte JETZT sofort ohne lange Vorrede mit dem passenden Beitrag für heute!`;
+
+    const targetUrl = "https://chatgpt.com/?q=" + encodeURIComponent(ORHAN_PROMPT);
+    document.getElementById("chatgptLink").href = targetUrl;
+
+    window.addEventListener("DOMContentLoaded", async () => {
+      try {
+        await navigator.clipboard.writeText(ORHAN_PROMPT);
+      } catch (e) {
+        // Fallback ignorieren, da URL-Parameter ?q= primär greift
+      }
+      setTimeout(() => {
+        window.location.href = targetUrl;
+      }, 1200);
+    });
+  </script>
+</body>
+</html>
